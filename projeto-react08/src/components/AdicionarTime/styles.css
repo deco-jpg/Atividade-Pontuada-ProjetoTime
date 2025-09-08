@@ -1,0 +1,107 @@
+/* Container principal do componente */
+.adicionar-time {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  background-color: #f9f9f9;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  /* Removido text-align: center daqui para dar mais controle aos elementos */
+}
+
+/* Estilo para a logo */
+.adicionar-time img {
+  display: block; /* Importante para que margin: auto funcione */
+  margin: 0 auto 20px auto; /* Centraliza horizontalmente e adiciona margem inferior */
+  width: 100px; /* Ajuste o tamanho da logo conforme necessário */
+}
+
+/* Estilo para os títulos */
+.adicionar-time h2 {
+  text-align: center; /* Centraliza o texto do h2 */
+  color: #007A33; /* Verde Celtics */
+  margin-bottom: 20px;
+  border-bottom: 2px solid #000000; /* Preto */
+  padding-bottom: 10px;
+  font-weight: 600;
+  display: inline-block; /* Mantido para que a borda inferior se ajuste ao texto */
+}
+
+/* Estilo para os formulários */
+.adicionar-time form {
+  display: flex;
+  flex-direction: column; /* Alinha os itens em coluna para melhor controle */
+  align-items: center; /* Centraliza os itens do formulário horizontalmente */
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+/* Estilo para os inputs de texto */
+.adicionar-time input[type="text"] {
+  width: 100%; /* Ocupa toda a largura disponível no flex item */
+  max-width: 300px; /* Limita a largura máxima do input para não ficar muito largo */
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  box-sizing: border-box; /* Garante que padding não aumente a largura */
+}
+
+.adicionar-time input[type="text"]:focus {
+  outline: none;
+  border-color: #007A33;
+  box-shadow: 0 0 5px rgba(0, 122, 51, 0.5);
+}
+
+/* Estilo para os botões */
+.adicionar-time button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  background-color: #007A33; /* Verde Celtics */
+  color: #FFFFFF; /* Branco */
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  width: auto; /* Deixa o botão se ajustar ao conteúdo */
+}
+
+.adicionar-time button:hover {
+  background-color: #004D22; /* Um verde mais escuro para o hover */
+  transform: translateY(-2px);
+}
+
+.adicionar-time button:active {
+  transform: translateY(0);
+}
+
+/* Estilo para as listas não ordenadas */
+.adicionar-time ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  text-align: center; /* Centraliza o conteúdo da lista, se houver */
+}
+
+/* Estilo para os itens da lista */
+.adicionar-time li {
+  display: inline-block; /* Permite centralizar o li usando text-align no pai */
+  padding: 12px;
+  background-color: #F0F8FF; /* Um azul/branco muito claro */
+  border: 1px solid #cce5ff;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  color: #000000; /* Preto */
+  font-size: 16px;
+  transition: background-color 0.2s ease;
+  text-align: left; /* Mantém o texto dentro do li alinhado à esquerda */
+  max-width: 80%; /* Para que o li não fique muito largo */
+}
+
+.adicionar-time li:hover {
+  background-color: #d6eaff;
+}
